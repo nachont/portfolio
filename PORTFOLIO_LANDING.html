@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automation & Short-Video Engineering — Services & Kits</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #131722;
+      --border: #232a3b;
+      --text: #eef1f7;
+      --muted: #98a2b3;
+      --accent: #6366f1;
+      --accent2: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 48px; }
+    .badge {
+      display: inline-block;
+      background: rgba(99, 102, 241, 0.15);
+      color: #a5b4fc;
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .subtitle { color: var(--muted); font-size: 18px; max-width: 680px; margin: 0 auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 48px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.featured { border-color: var(--accent); box-shadow: 0 0 0 1px rgba(99,102,241,0.3); }
+    .price { font-size: 32px; font-weight: 800; margin: 12px 0; color: #fff; }
+    .price span { font-size: 14px; color: var(--muted); font-weight: 500; }
+    ul { list-style: none; margin: 16px 0 24px; }
+    li { margin-bottom: 8px; color: #d0d5dd; font-size: 14px; }
+    li::before { content: "✓ "; color: var(--accent2); font-weight: bold; }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      background: var(--accent);
+      color: #fff;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn.secondary { background: #1e2433; border: 1px solid var(--border); }
+    .stack {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 32px;
+    }
+    .stack h2 { font-size: 20px; margin-bottom: 12px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill {
+      background: #1a2030;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Available for Custom Automation &amp; TypeScript/Node.js Work</span>
+      <h1>Automated Video Pipelines &amp; Web Engineering</h1>
+      <p class="subtitle">I build programmatic short-form video generators (Remotion + FFmpeg + TTS), API automations, and production-ready TypeScript/React web apps.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <div>
+          <h3>Starter Automation Kit</h3>
+          <div class="price">$39 <span>USD one-time</span></div>
+          <p style="color:var(--muted);font-size:14px;">Complete source code to batch-render vertical 9:16 Shorts/Reels with AI voiceover and burned-in captions.</p>
+          <ul>
+            <li>Remotion + React TypeScript templates</li>
+            <li>Edge-TTS + FFmpeg fast render script</li>
+            <li>Auto-generated .ASS animated subtitles</li>
+            <li>Full setup guide &amp; commercial license</li>
+          </ul>
+        </div>
+        <a class="btn secondary" href="#contact-payhip">Get the Kit ($39)</a>
+      </div>
+
+      <div class="card featured">
+        <div>
+          <h3>Custom Video / Web Automation</h3>
+          <div class="price">$220 <span>USD fixed</span></div>
+          <p style="color:var(--muted);font-size:14px;">Turnkey pipeline tailored to your brand, SaaS, or YouTube/TikTok channel — delivered in 48–72 hours.</p>
+          <ul>
+            <li>Custom Remotion or FFmpeg video templates</li>
+            <li>Automated script-to-MP4 CLI or web UI</li>
+            <li>API / Webhook / Notion / Sheets integration</li>
+            <li>Deployment + walkthrough documentation</li>
+          </ul>
+        </div>
+        <a class="btn" href="https://www.upwork.com/freelancers/~01c9315429abcad071" target="_blank" rel="noopener">Book Project ($220)</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>Bug Fix &amp; Feature Sprint</h3>
+          <div class="price">$180 <span>USD fixed</span></div>
+          <p style="color:var(--muted);font-size:14px;">Fast root-cause debugging and clean PRs for React, React Native, TypeScript, and Node.js codebases.</p>
+          <ul>
+            <li>Root-cause analysis &amp; regression tests</li>
+            <li>TypeScript / React / Next.js / Node.js</li>
+            <li>Clean PR with before/after verification</li>
+            <li>48h turnaround for scoped issues</li>
+          </ul>
+        </div>
+        <a class="btn secondary" href="https://www.upwork.com/freelancers/~01c9315429abcad071" target="_blank" rel="noopener">Request Sprint ($180)</a>
+      </div>
+    </section>
+
+    <section class="stack">
+      <h2>Proven Stack</h2>
+      <div class="pills">
+        <span class="pill">TypeScript / Node.js</span>
+        <span class="pill">React / Next.js</span>
+        <span class="pill">Remotion 4</span>
+        <span class="pill">FFmpeg</span>
+        <span class="pill">Edge-TTS</span>
+        <span class="pill">REST &amp; GraphQL APIs</span>
+        <span class="pill">GitHub Actions</span>
+      </div>
+    </section>
+
+    <footer id="contact-upwork">
+      <p id="contact-payhip">Replace the button links above with your Payhip/Gumroad checkout URL, Upwork profile, or PayPal.me link before publishing on GitHub Pages.</p>
+    </footer>
+  </div>
+</body>
+</html>
